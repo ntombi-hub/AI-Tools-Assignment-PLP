@@ -1,0 +1,47 @@
+PART 1 — THEORY (30%)
+1. What is TensorFlow and what is it used for?
+
+TensorFlow is an open-source deep learning framework developed by Google. It is used for building, training, and deploying machine learning models. TensorFlow supports neural networks, computer vision, NLP, reinforcement learning, and runs on CPUs, GPUs, and TPUs. It is commonly used for real-world applications such as image classification, speech recognition, and time-series prediction.
+
+2. What is PyTorch? How is it different from TensorFlow?
+
+PyTorch is a deep learning framework developed by Meta AI. It is popular for research because of its dynamic computation graphs, which allow flexible model development and easier debugging.
+
+Differences:
+
+TensorFlow	PyTorch
+Static graphs (earlier versions)	Dynamic graphs
+More popular for production	More popular for research
+Larger enterprise ecosystem	More pythonic, easier to use
+3. What is Scikit-learn used for?
+
+Scikit-learn is a machine learning library for classical ML algorithms such as SVM, Decision Trees, Random Forests, Logistic Regression, KNN, PCA, Clustering, etc.
+Unlike TensorFlow/PyTorch, it is NOT used for deep learning — it is used for small to medium ML tasks.
+
+4. What is spaCy and what is it used for?
+
+spaCy is a production-grade Natural Language Processing (NLP) library. It provides tools for:
+
+Named Entity Recognition (NER)
+
+Part-of-speech tagging
+
+Lemmatization
+
+Tokenization
+
+Text classification
+
+It is optimized for speed and deployment in real-world applications.
+
+5. Difference between training, validation and testing datasets
+
+Training set: Used to teach the model the patterns.
+
+Validation set: Used during training for tuning hyperparameters (e.g., learning rate, number of layers).
+
+Test set: Used at the end to evaluate final model performance.
+
+6. Importance of GPUs in AI training
+
+GPUs accelerate matrix operations used in deep learning. They make training models 10–100x faster, enabling high-performance AI such as image recognition and large language models.
